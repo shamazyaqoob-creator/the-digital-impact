@@ -1,0 +1,77 @@
+.nav {
+    background-color: #F7F7F7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 10px;
+    justify-content: space-around;
+    height: 150px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    border-bottom: solid 20px dodgerblue;
+
+    padding: 0px;
+    margin: 0px;
+
+
+
+}
+
+.pp {
+    background-color: #F7F7F7;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.ee {
+    display: flex;
+    gap: 300px;
+}
+
+.ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    color: dodgerblue;
+    background-color: #F7F7F7;
+    /* max-width: 800px; */
+    margin-right: 200px;
+}
+
+.a {
+    text-decoration: none;
+    color: dodgerblue;
+    background-color: #F7F7F7;
+    display: flex;
+}
+
+button {
+    background-color: dodgerblue;
+    border: solid 1px rgb(112, 213, 216);
+    padding: 7px 10px;
+    border-radius: 20px;
+    padding: 5px 30px 10px 30px;
+    /* color: dodgerblue; */
+    color: wheat;
+    display: flex;
+    align-items: center;
+}
+
+.li {
+    color: dodgerblue;
+    background-color: #F7F7F7;
+}
+a.active {
+  color: red;
+}
+a.pending {
+  color: blue;
+}
+a.transitioning {
+  view-transition-name: my-transition;
+}

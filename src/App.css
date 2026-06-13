@@ -1,0 +1,48 @@
+/* .con {
+  display: flex;
+  justify-content: space-between;
+ background-color: black;
+  align-items: center;
+  color: whitesmoke;
+}
+
+ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+button {
+  height: 50px;
+  background-color: darkgreen;
+  width: 70px;
+  border-radius: 20px 30px 20px 30px;
+}
+
+a {
+  text-decoration: none;
+  color: whitesmoke;
+}
+
+.content {
+  color: white;
+  rotate: 90deg;
+  height: 20px;
+  width: 300px;
+  position: relative;
+  top: 290px;
+  right: 150px;
+}
+
+.container {
+  display: flex;
+  gap: 150px;
+  justify-content: center;
+  /* justify-content: space-around; */
+  /* align-items: center;
+  margin-top: 100px;
+  color: whitesmoke;
+}
+.mm{
+  font-size: 30px;
+}  */

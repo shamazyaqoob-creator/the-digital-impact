@@ -1,0 +1,73 @@
+.sy{
+    display: flex;
+    gap: 30px;
+    background-color: dodgerblue;
+}
+ul{
+    list-style: none;
+    background-color: dodgerblue;
+    width: 200px;
+ 
+}
+a{
+    text-decoration: none;
+    background-color: dodgerblue;
+    color: white;
+   
+}
+.footer{
+    margin-top: 100px;
+   
+}
+li{
+ background-color: dodgerblue;
+
+}
+.bb{
+    background-color: dodgerblue;
+    display: flex;
+    gap: 200px;
+}
+.div1{
+    display: flex;
+    justify-content: space-around;
+    background-color: dodgerblue;
+    color: white;
+    height: 800px;
+    width: 1250px;
+}
+.img{
+    border-radius: 50px;
+}
+.de{
+    background-color: dodgerblue;
+    color: white;
+}
+.bn{
+     background-color: dodgerblue;
+    color: white;
+}
+.hr3{
+    background-color: white;
+    color: white;
+    size: 0px;
+}
+.div6{
+    background-color: dodgerblue;
+    margin: 0px;
+    padding: 0px;
+}
+button{
+    background-color: dodgerblue;
+    border: solid 1px rgb(112, 213, 216);
+    padding: 7px 10px;
+    border-radius: 20px;
+    padding: 5px 30px 10px 30px;
+    /* color: dodgerblue; */
+    color: wheat;
+    display: flex;
+    align-items: center; 
+}
+.jj{
+    color: black;
+}
